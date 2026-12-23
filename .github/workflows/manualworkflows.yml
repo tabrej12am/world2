@@ -1,0 +1,13 @@
+name: manual_workflow
+
+on: 
+ push:
+    branches: [main]
+
+jobs:
+    demo:
+       runs-on: ubuntu-latest
+
+       steps:
+           - name: Good_morning
+             run: echo "hello govind , how are you"
