@@ -2,10 +2,18 @@ name: manual_workflow
 
 on: 
  workflow_dispatch: 
+inputs:
+name:
+description: 'name'
+type: string
+defaults: 'test'
+  
+  
 
 
 jobs:
-    demo:
+  
+ demo:
        runs-on: ubuntu-latest
 
        steps:
